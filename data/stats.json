@@ -1,10 +1,10 @@
 {
   "chess": {
     "user": "srinath_kishore",
-    "games": 14651,
-    "wins": 7169,
+    "games": 14658,
+    "wins": 7171,
     "blitz": {
-      "rating": 1246,
+      "rating": 1222,
       "best": 1377
     },
     "rapid": {
@@ -15,14 +15,14 @@
       "rating": 1139,
       "best": 1168
     },
-    "updatedAt": "2026-12-01T17:27:39.450Z"
+    "updatedAt": "2026-12-02T22:47:44.905Z"
   },
   "leetcode": {
     "user": "user7929B",
     "solved": 641,
-    "easy": 530,
-    "medium": 101,
+    "easy": 529,
+    "medium": 102,
     "hard": 10,
-    "updatedAt": "2026-10-19T19:00:43.461Z"
+    "updatedAt": "2026-12-02T22:47:45.067Z"
   }
 }

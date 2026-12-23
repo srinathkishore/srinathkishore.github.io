@@ -1,10 +1,10 @@
 {
   "chess": {
     "user": "srinath_kishore",
-    "games": 14736,
-    "wins": 7211,
+    "games": 14759,
+    "wins": 7221,
     "blitz": {
-      "rating": 1261,
+      "rating": 1238,
       "best": 1377
     },
     "rapid": {
@@ -15,7 +15,7 @@
       "rating": 1139,
       "best": 1168
     },
-    "updatedAt": "2026-12-21T07:20:17.543Z"
+    "updatedAt": "2026-12-23T07:19:34.695Z"
   },
   "leetcode": {
     "user": "user7929B",
